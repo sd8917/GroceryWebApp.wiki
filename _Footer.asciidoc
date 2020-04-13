@@ -1,0 +1,3 @@
+----
+here we manage how to deliver the vegetable and essential good to the customer following the pm's distance maintaining rule.
+----
